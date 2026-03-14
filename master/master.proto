@@ -1,0 +1,16 @@
+syntax = "proto3";
+package master;
+option go_package = "github.com/bintangaldian17/hris-proto/master";
+
+service MasterService {
+  rpc GetEmployee (EmployeeRequest) returns (EmployeeResponse);
+}
+
+message EmployeeRequest {
+  string employee_id = 1;
+}
+
+message EmployeeResponse {
+  string name = 1;
+  string position = 2;
+}
